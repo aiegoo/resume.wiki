@@ -1,17 +1,17 @@
 Day 1
-## 수업 흐름
+## My path overview
 
-1. 파이썬 기초 문법
-2. 파이썬 데이터분석 패키지
-3. 머신러닝
-4. 딥러닝
-5. Django 웹 서비스 project
+1. python basic syntax
+2. python data analysis package
+3. machine learning
+4. deep learning
+5. Django web service project
 
-## 원격툴
+## remote desktop tool
 
 <https://remotedesktop.google.com/support>
 
-## [04] cx_freeze로 EXE 만들기
+## [04] cx_freeze for EXE (like a batch file)
 
 ### 1. <http://cx-freeze.sourceforge.net>
 ### 2. install
@@ -20,7 +20,7 @@ Day 1
   pip install cx_freeze
   ```
 
-### 3. script 생성
+### 3. script
 
   ```python
   # /reexam/Setup.py
@@ -36,11 +36,11 @@ Day 1
         # executables = [Executable("re09.py", base="Win32GUI")])
   ```
 
-### 4. 실행
+### 4. how to execute
 
   ```bash
   setup.py build
   build/exe.win-amd64-3.6/re09.exe
   ```
   
-  실행
+ execute
