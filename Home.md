@@ -1,6 +1,12 @@
 # Python and anaconda
 저를 찾아 주셔서 감사합니다. 요즘 열심히 배우고 있는 파이선 포털입니다. 현재 너무 만족해 하는 언어와 프레임워크여서 앞으로 계속 업데이트 될 것이고 지금도 늦지 않았다는 심정으로 진행 과정을 와이키에 담아 보려고 합니다.
 
+<p align="center">
+<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
+<a href="https:/pf1.36io.co"><img src="./stable-v1.png" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/license.svg" alt="License"></a>
+</p>
+
 ## 경과
 ### 시작은
 > 시작은 아무런 준비없이 당시 진행하던 프로젝트의 난제를 해결 하는 과정에서 알게 된 언어였습니다. 이후 시스코사 장비와 이를 다루는 교육, 그리고 통신서버 커스트마이징을 하게 되었는데 이때 등장한 구원 투수였습니다.
