@@ -1,4 +1,4 @@
-  <p align="center"><img src="tonyillust.svg" style="width: 5%"></p>
+  <p align="center"><img src="tonyillust1.svg" style="width: 2%"></p>
   [Home](https://github.com/aiegoo/resume/wiki/Home)
   <details open>
   <summary>
