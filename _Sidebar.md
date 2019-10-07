@@ -4,8 +4,9 @@
   Day 1 9 lectures
   </summary>
   <ul>
+  ```CommonMarkGhPages
   [Day 1](day1/readme.md)
-<<<<<<< HEAD
+  ```
     <li> <a href="https://github.com/aiegoo/resume/wiki/1_overview">1 overview </a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/2_python_install">2 python install</a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/3_anaconda">3 ananconda</a>
@@ -15,17 +16,6 @@
     <li><a href="https://github.com/aiegoo/resume/wiki/7_sequential_data">7 sequential data </a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/8_list_tuple">8 list && tuple </a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">9 if && command ts </a>
-=======
-    <li> <a href="https://github.com/aiegoo/resume/wiki/1_overview">1 overview
-    <li> <a href="https://github.com/aiegoo/resume/wiki/2_python_install">2 python install</a>
-    <li> <a href="https://github.com/aiegoo/resume/wiki/3_anaconda">3 ananconda</a>
-    <li> <a href="https://github.com/aiegoo/resume/wiki/4_virtenv"> 4 virtual environment
-    <li> <a href="https://github.com/aiegoo/resume/wiki/5_Jupyter"> 5 jupyter notebook
-    <li> <a href="https://github.com/aiegoo/resume/wiki/6_data_type"> 6 data types str
-    <li><a href="https://github.com/aiegoo/resume/wiki/7_sequential_data">7 sequential data]
-    <li> <a href="https://github.com/aiegoo/resume/wiki/8_list_tuple">8 list && tuple
-    <li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">9 if && command ts
->>>>>>> ce0fd7a7dae09c17acd9a2862f535e015d64f2f3
     </ul>
   </details>
   <details>
