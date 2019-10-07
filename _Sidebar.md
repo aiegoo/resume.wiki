@@ -1,4 +1,4 @@
-  * [Home](Home.md)
+  * [Home](https://github.com/aiegoo/resume/wiki/Home)
   <details open>
   <summary>
   Day 1 9 lectures
