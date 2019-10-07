@@ -2,7 +2,7 @@
   * [Day 1](day1/readme.md)
     * [1 overview](https://github.com/aiegoo/resume/wiki/1_overview)
     * [2 python install](https://github.com/aiegoo/resume/wiki/2_python_install)
-    * [3 ananconda](https://github.com/aiegoo/resume/wiki/2_anaconda)
+    * [3 ananconda](https://github.com/aiegoo/resume/wiki/3_anaconda)
     * [4 virtual environment](https://github.com/aiegoo/resume/wiki/4_virtenv)
     * [5 jupyter notebook](https://github.com/aiegoo/resume/wiki/5_Jupyter)
     * [6 data types str](https://github.com/aiegoo/resume/wiki/6_data_type)
