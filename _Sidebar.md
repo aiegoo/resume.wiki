@@ -1,4 +1,5 @@
-  * [Home](https://github.com/aiegoo/resume/wiki/Home)
+  <p align="center"><img src="tonyillust.svg" style="width: 5%"></p>
+  [Home](https://github.com/aiegoo/resume/wiki/Home)
   <details open>
   <summary>
   Day 1 9 lectures
