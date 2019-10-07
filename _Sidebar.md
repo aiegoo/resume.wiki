@@ -4,9 +4,7 @@
   Day 1 9 lectures
   </summary>
   <ul>
-  ```CommonMarkGhPages
-  [Day 1](day1/readme.md)
-  ```
+  <a href="readme.md">[Day 1]</a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/1_overview">1 overview </a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/2_python_install">2 python install</a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/3_anaconda">3 ananconda</a>
