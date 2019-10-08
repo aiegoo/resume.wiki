@@ -33,7 +33,7 @@ password: testing
 > anaconda3 install methods are not explained here. Plz refer to other page here for the installation instructions.
 
 ```
-virtualenv --python=/root/anaconda3/bin/python3 oscar # it took me two days to figure this out -- my virtualenv executable files were installed during the anaconda installation - run which python3 to display the path
+virtualenv --python=/root/anaconda3/bin/python3 oscar # it took me two days to figure this out -- my virtualenv executable files were installed during the anaconda installation - run which python3 to display the path # to create virtualenv from conda, run conda create --name oscar python=3.5
 ```
 ```
 make sandbox
