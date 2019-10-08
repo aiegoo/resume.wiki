@@ -1,5 +1,6 @@
 1. check the documentation
    [django-oscar documentation](https://django-oscar.readthedocs.io/en/stable/internals/sandbox.html)
+   [goto answer18 for urls](https://stackoverflow.com/questions/24123150/pyvenv-3-4-returned-non-zero-exit-status-1)
 
 ### Run the sandbox locally
 It’s pretty straightforward to get the sandbox site running locally so you can play around with Oscar.
