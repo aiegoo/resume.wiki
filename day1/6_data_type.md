@@ -44,9 +44,15 @@
 7) 한라인 주석: #
 
 8) 여러라인 주석: '''  .....  ''' or """ ..... """
+9) Error type
+   1) syntax 
+   2) logi
+10) Debugging
+    > reading, running , ruminating, retreating
+11) keywords
+     and del from None True as elif global nonlocal try assert else if not while break except import or with class False in pass yield continue finally is raise def for lambda return
   
-  
-9. 한글 선언: 파일의 맨위에 아래의 코드를 선언합니다.
+12. 한글 선언: 파일의 맨위에 아래의 코드를 선언합니다.
 - Jupyter Notebook, PyCharm은 생략
 - Eclipse PyDev: # -*- coding: utf-8 -*-
                      또는
