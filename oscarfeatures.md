@@ -4,6 +4,7 @@
 <!-- <style>
 .django-content {width: 70%;}
 .float-right {float: right;}
+.float-left {float: left;}
 img *{
   display: block;
   max-width: 50%;
