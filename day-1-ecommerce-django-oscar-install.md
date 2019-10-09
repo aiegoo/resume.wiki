@@ -1,4 +1,5 @@
-1. check the documentation<br>
+## django-oscar
+### check the documentation<br>
 >
    [django-oscar documentation](https://django-oscar.readthedocs.io/en/stable/internals/sandbox.html)<br>
    [site without sample products](http://178.128.223.232:8082/en-gb/dashboard)
@@ -45,6 +46,7 @@ virtualenv --python=/root/anaconda3/bin/python3 oscar # it took me two days to f
 pip install django
 make sandbox
 vim settings.py #add ip to default of allowed_hosts
+python manage.py createsuperuser
 python manage.py migrate 
 ```
 ```
