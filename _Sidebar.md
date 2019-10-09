@@ -2,6 +2,8 @@
   
   <p align="center"><img src="tonyillustWyoga.svg" style="width: 40%; max-width: 50%;"></p>
 
+  [jupyter cheatsheet](./day1/jupyter.md)
+
   <details open>
   <summary>
   Day 1 9 lectures
