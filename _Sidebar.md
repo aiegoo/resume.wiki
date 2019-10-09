@@ -2,7 +2,7 @@
   
   <p align="center"><img src="tonyillustWyoga.svg" style="width: 40%; max-width: 50%;"></p>
 
-  [jupyter cheatsheet](./day1/jupyter.md)
+  [jupyter cheatsheet](jupyter_cheatsheet.md)
 
   <details open>
   <summary>
