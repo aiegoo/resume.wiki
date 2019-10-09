@@ -1,7 +1,7 @@
 [⁂](view-source:https://www.accura-tech.com/django-development.php)
 
 ### oscar features
-<style>
+<!-- <style>
 .django-content {width: 70%;}
 .float-right {float: right;}
 img *{
@@ -12,13 +12,13 @@ img *{
   float: none!important;
 }
 .django-features {width: 40%;}
-</style>
+</style> -->
 <h2>Features of Django-oscar</h2>
 
 <p>Django Oscar can handle any business requirements and solve complex problems like integrating payment methods and payment processing quickly and efficiently.</p>
 
 <div class="django-content">
-     <div class="float-left django-features">
+     <div class="float-left django-features" style="float:left">
           <div class="feature-box">
                <div class="feature-img">
                     <img src="https://www.accura-tech.com/images/features/product-search.jpg" alt="Product Search Box" />
@@ -28,7 +28,7 @@ img *{
                </div> <!-- feature-text -->
           </div><!-- featurebox -->
      </div><!-- django features -->
-     <div class="float-right django-features">
+     <div class="float-right django-features" style="float: right" style="float: right">
           <div class="feature-box">
                <div class="feature-img">
                     <img src="https://www.accura-tech.com/images/features/product-details.jpg" alt="Product Details Window" />
@@ -38,7 +38,7 @@ img *{
                </div><!-- feature-text -->
           </div><!-- featuer box -->
      </div><!-- django features -->
-     <div class="float-left django-features">
+     <div class="float-left django-features" style="float: left">
           <div class="feature-box">
                <div class="feature-img">
                     <img src="https://www.accura-tech.com/images/features/product-filtering.jpg" alt="Product Filtering Options" />
@@ -48,7 +48,7 @@ img *{
                </div>
           </div>
      </div>
-                        <div class="float-right django-features">
+                        <div class="float-right django-features" style="float: right">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/payments.jpg" alt="Payment Methods" />
@@ -58,7 +58,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-left django-features">
+                        <div class="float-left django-features" style="float: left">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/cms.jpg" alt="Content Management" />
@@ -68,7 +68,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-right django-features">
+                        <div class="float-right django-features" style="float: right">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/reviews.jpg" alt="Product Reviews" />
@@ -78,7 +78,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-left django-features">
+                        <div class="float-left django-features" style="float: left">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/checkout.jpg" alt="Checkout Shopping Cart" />
@@ -88,7 +88,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-right django-features">
+                        <div class="float-right django-features" style="float: right">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/scalability.jpg" alt="Multiple Users" />
@@ -98,7 +98,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-left django-features">
+                        <div class="float-left django-features" style="float: left">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/language.jpg" alt="Language Support" />
@@ -108,7 +108,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-right django-features">
+                        <div class="float-right django-features" style="float: right">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/nearest-store.jpg" alt="Store Locator" />
@@ -118,7 +118,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-left django-features">
+                        <div class="float-left django-features" style="float: left">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/feature-rich.jpg" alt="New Features" />
@@ -127,7 +127,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-right django-features">
+                        <div class="float-right django-features" style="float: right">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/domain.jpg" alt="Domain Driven" />
@@ -137,7 +137,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-left django-features">
+                        <div class="float-left django-features" style="float: left">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/security.jpg" alt="Security Measures" />
@@ -147,7 +147,7 @@ img *{
                                 </div>
                             </div>
                         </div>
-                        <div class="float-right django-features">
+                        <div class="float-right django-features" style="float: right">
                             <div class="feature-box">
                                 <div class="feature-img">
                                     <img src="https://www.accura-tech.com/images/features/wishlist.jpg" alt="Customer Wishlist" />
