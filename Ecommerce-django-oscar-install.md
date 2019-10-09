@@ -36,18 +36,33 @@ username: superuser
 email: superuser@example.com
 password: testing
 
-### run sandbox on linux centos 7
+### run sandbox on linux centos 7 using condas
 > anaconda3 install methods are not explained here. Plz refer to other page here for the installation instructions.
 
 ```
-virtualenv --python=/root/anaconda3/bin/python3 oscar # it took me two days to figure this out -- my virtualenv executable files were installed during the anaconda installation - run which python3 to display the path # to create virtualenv from conda, run conda create --name oscar python=3.5
+virtualenv --python=/root/anaconda3/bin/python3 oscar # it took me two days to figure this out -- my virtualenv executable files were installed during the anaconda installation - run which python3 to display the path # to create virtualenv from conda, run conda create --namepip oscar python=3.5
 ```
 ```
 pip install django
 make sandbox
 vim settings.py #add ip to default of allowed_hosts
+python manage.py migrate
 python manage.py createsuperuser
-python manage.py migrate 
 ```
 ```
 sandbox/manage.py runserver ip:port ## before running this, make sure to run vim /sandbox/settings.py to add the ip to allowed_hosts default in addition to 127...
+
+### run sandbox on linux centos 7 using virtualenv without mkvirtuealenvwrapper
+```
+# deactivate or conda deactivate before starting anew
+git clone django-oscar
+virtualenv --python=/root/anaconda3/bin/python3 oscar
+source /root/repos/oscar/oscar/bin/activate
+pip install django
+make sandbox
+vim settings.py
+python manage.py migrate
+sandbox/manage.py runserver 178.xxx.xxx.xxx:8085
+
+### oscar features
+[features](oscarfeatures.md)
