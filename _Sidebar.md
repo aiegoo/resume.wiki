@@ -2,11 +2,10 @@
   
   <p align="center"><img src="tonyillustWyoga.svg" style="width: 40%; max-width: 50%;"></p>
 
-  [jupyter cheatsheet](jupyter_cheatsheet.md)
-
   <details open>
-  <summary>
-  Day 1 9 lectures
+  <summary markdown="1">
+  ### Day 1 9 lectures
+  [jupyter cheatsheet](jupyter_cheatsheet.md)
   </summary>
   <ul>
   <a href="readme.md">[Day 1]</a>
