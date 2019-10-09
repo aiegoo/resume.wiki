@@ -55,14 +55,17 @@ sandbox/manage.py runserver ip:port ## before running this, make sure to run vim
 ### run sandbox on linux centos 7 using virtualenv without mkvirtuealenvwrapper
 ```
 # deactivate or conda deactivate before starting anew
-git clone django-oscar
-virtualenv --python=/root/anaconda3/bin/python3 oscar
-source /root/repos/oscar/oscar/bin/activate
-pip install django
-make sandbox
-vim settings.py
-python manage.py migrate
-sandbox/manage.py runserver 178.xxx.xxx.xxx:8085
+|    |
+|:---|
+|git clone django-oscar    |
+|virtualenv --python=/root/anaconda3/bin/python3 oscar    |
+|source /root/repos/oscar/oscar/bin/activate    |
+|pip install django    |
+|make sandbox    |
+|vim settings.py    |
+|python manage.py migrate    |
+|sandbox/manage.py runserver 178.xxx.xxx.xxx:8085    |
+|    |
 
 ### oscar features
 [features](oscarfeatures.md)
