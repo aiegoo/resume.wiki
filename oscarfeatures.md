@@ -2,7 +2,16 @@
 
 ### oscar features
 <style>
+.django-content {width: 70%;}
 .float-right {float: right;}
+img *{
+  display: block;
+  max-width: 50%;
+  height: auto;
+  margin: auto;
+  float: none!important;
+}
+.django-features {width: 40%;}
 </style>
 <h2>Features of Django-oscar</h2>
 
