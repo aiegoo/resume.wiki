@@ -15,7 +15,6 @@ img *{
 .django-features {width: 40%;}
 </style> -->
 <h2>Features of Django-oscar</h2>
-![](images/features.png)
 <p>Django Oscar can handle any business requirements and solve complex problems like integrating payment methods and payment processing quickly and efficiently.</p>
 
 <div class="django-content">
