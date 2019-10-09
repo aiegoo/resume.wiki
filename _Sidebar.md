@@ -1,11 +1,10 @@
-  [Home](https://github.com/aiegoo/resume/wiki/Home) [by tonyleekorea](https://pf1.36io.co)
+  [Home](https://github.com/aiegoo/resume/wiki/Home) [by tonyleekorea](https://pf1.36io.co) [jupyter](jupyter_cheatsheet.md)
   
   <p align="center"><img src="tonyillustWyoga.svg" style="width: 40%; max-width: 50%;"></p>
 
   <details open>
-  <summary markdown="1">
-  ### Day 1 9 lectures
-  [jupyter cheatsheet](jupyter_cheatsheet.md)
+  <summary>
+  Day 1 9 lectures
   </summary>
   <ul>
   <a href="readme.md">[Day 1]</a>
