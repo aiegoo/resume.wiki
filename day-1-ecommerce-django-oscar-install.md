@@ -1,7 +1,11 @@
 1. check the documentation<br>
 >
    [django-oscar documentation](https://django-oscar.readthedocs.io/en/stable/internals/sandbox.html)<br>
-   [goto answer18 for urls](https://stackoverflow.com/questions/24123150/pyvenv-3-4-returned-non-zero-exit-status-1)
+   [site without sample products](http://178.128.223.232:8082/en-gb/dashboard)
+```
+user: master@tonyleekorea.com
+passwd:tony1009!
+```
 ---
 ### Run the sandbox locally
 It’s pretty straightforward to get the sandbox site running locally so you can play around with Oscar.
@@ -38,7 +42,10 @@ password: testing
 virtualenv --python=/root/anaconda3/bin/python3 oscar # it took me two days to figure this out -- my virtualenv executable files were installed during the anaconda installation - run which python3 to display the path # to create virtualenv from conda, run conda create --name oscar python=3.5
 ```
 ```
+pip install django
 make sandbox
+vim settings.py #add ip to default of allowed_hosts
+python manage.py migrate 
 ```
 ```
 sandbox/manage.py runserver ip:port ## before running this, make sure to run vim /sandbox/settings.py to add the ip to allowed_hosts default in addition to 127...
