@@ -203,7 +203,7 @@ greeting('Jose')
 ```
 
     Hello Jose
-[specifier](specifier.md)
+[specifier](https://github.com/aiegoo/resume/wiki/specifier)
 
 ## Using return
 Let's see some example that use a <code>return</code> statement. <code>return</code> allows a function to *return* a result that can then be stored as a variable, or used in whatever manner a user wants.

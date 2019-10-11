@@ -90,3 +90,5 @@ place</p></td>
 </tr>
 </tbody>
 </table>
+
+[back to 9 if command](https://github.com/aiegoo/resume/wiki/9_if_command_ts)
