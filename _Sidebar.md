@@ -1,4 +1,4 @@
-  [Home](https://github.com/aiegoo/resume/wiki/Home) [by tonyleekorea](https://pf1.36io.co) [jupyter](https://github.com/aiegoo/resume/wiki/jupyter_cheatsheet)
+  [Home](https://github.com/aiegoo/resume/wiki/Home) [by tonyleekorea](https://pf1.36io.co) [jupyter](https://github.com/aiegoo/resume/wiki/jupyter_cheatsheet)[pynative](https://pynative.com/)
   
   <p align="center"><img src="tonyillustWyoga.svg" style="width: 40%; max-width: 50%;"></p>
 
