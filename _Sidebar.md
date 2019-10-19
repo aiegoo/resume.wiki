@@ -37,22 +37,40 @@
     <li> [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   </details>
   </ul>
-  <details open>
+  <details>
   <summary>
-  Day 3 9 lectures
+  Day 3 11 lectures
   </summary>
   <ul>
   <a href="readme.md">[Day 3]</a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/3edu01">1 인공지능 RMSE </a> <li> <a href="https://github.com/aiegoo/resume/wiki/3edu02">2 평균제곱근 오차</a>
     <li><a href="https://github.com/aiegoo/resume/wiki/7_sequential_data">3 광고비용/클릭수 예측 </a>
-    <li> <a href="https://gi차hub.com/aiegoo/resume/wiki/8_list_tuple">4 csv 데이타 활용 </a>
-   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">5 선형회귀 모델 SVM </a>
-   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">6 SVM Model 2 </a>
-   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">7 Classification </a>
-   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">8 Clustering </a>
-   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">9 인공신경망 </a>
-   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">10 Tensorflow </a>
-   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">11 경사각 </a>
+    <li> <a href="https://gi차hub.com/aiegoo/resume/wiki/8_list_tuple">4 csv 데이타 활용</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">5 선형회귀 모델 SVM</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">6 SVM Model 2</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">7 Classification</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">8 Clustering</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">9 인공신경망</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">10 Tensorflow</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">11 경사각</a>
+    </ul>
+  </details>
+  <details open>
+  <summary>
+  Day 4
+  </summary>
+  <ul>
+  <a href="readme.md">[Day 3]</a>
+    <li> <a href="https://github.com/aiegoo/resume/wiki/3edu01">1 인공지능 RMSE </a> <li> <a href="https://github.com/aiegoo/resume/wiki/3edu02">2 평균제곱근 오차</a>
+    <li><a href="https://github.com/aiegoo/resume/wiki/7_sequential_data">3 광고비용/클릭수 예측 </a>
+    <li> <a href="https://gi차hub.com/aiegoo/resume/wiki/8_list_tuple">4 csv 데이타 활용</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">5 선형회귀 모델 SVM</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">6 SVM Model 2</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">7 Classification</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">8 Clustering</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">9 인공신경망</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">10 Tensorflow</a>
+   용<li> <a href="https://github.com/aiegoo/resume/wiki/9_if_command_ts">11 경사각</a>
     </ul>
   </details>
   * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
