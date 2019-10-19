@@ -25,6 +25,13 @@
   </summary>
   <ul>
   [Day 2](day2/readme.md)
+    <li> <a href="https://github.com/aiegoo/resume/wiki/2edu01">1 function handling </a>
+    <li> <a href="https://github.com/aiegoo/resume/wiki/2edu02">2 module package</a>
+    <li> <a href="https://github.com/aiegoo/resume/wiki/2edu03">3 ood class</a>
+    <li> <a href="https://github.com/aiegoo/resume/wiki/2edu04"> 4 library Pandas</a>
+    <li> <a href="https://github.com/aiegoo/resume/wiki/2edu05"> 5 lib Matplotlib</a>
+    <li> <a href="https://github.com/aiegoo/resume/wiki/2edu06"> 6 Numpy</a>
+    <li><a href="https://github.com/aiegoo/resume/wiki/7_sequential_data">7 day1 sequential data </a>
     <li> [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     <li> <a href="https://github.com/aiegoo/resume/wiki/1_function_global_local"> 2 function global local
     <li> [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
