@@ -39,7 +39,7 @@
   </ul>
   <details open>
   <summary>
-  Day 1 9 lectures
+  Day 3 9 lectures
   </summary>
   <ul>
   <a href="readme.md">[Day 3]</a>
