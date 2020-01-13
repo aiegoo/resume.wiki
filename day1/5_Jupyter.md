@@ -117,3 +117,25 @@ print("Hello 파이썬")
   
 3. 코드 입력후 Tab을 누르면 자동으로 Assist 목록이 출력됨.
    np.TAB 클릭
+
+### 서버에서 쥬피터 노트북 사용할때 자동 인스톨을 사용하면 다음이 설치가 됨.
+```
+Python 3 is a kernel that came with Conda
+I added Py
+Which is Python 3.6
+So use that kernel
+If you want to, of course
+Okay. All done
+Keras, Tensorflow CPU/GPU, lib and Django are installed
+jupyter notebook --no-browser --allow-root --ip=0.0.0.0
+
+Although my method of tunneling SSH is more secure because it does not allow anyone else to connect other than you
+ssh -N -L localhost:8888:localhost:8888 root@159.89.192.225
+And run the notebook like this:
+
+jupyter notebook --no-browser --allow-root
+That will keep everything safe and secure... or you can do the --ip=0.0.0.0 and then just connect. Which ever you prefer
+
+create install.sh and requirements.txt 
+https://github.com/aiegoo/resume/issues/2#issue-549054063
+```
