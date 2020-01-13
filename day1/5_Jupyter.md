@@ -138,4 +138,24 @@ That will keep everything safe and secure... or you can do the --ip=0.0.0.0 and 
 
 create install.sh and requirements.txt 
 https://github.com/aiegoo/resume/issues/2#issue-549054063
+
+-example on CentOs
+
+yum install git mercurial -y
+yum install libXcomposite libXcursor libXi libXtst libXrandr alsa-lib mesa-libEGL libXdamage mesa-libGL libXScrnSaver -y
+chmod +x Anaconda3-2019.10-Linux-x86_64.sh
+./Anaconda3-2019.10-Linux-x86_64.sh -b -p $HOME/anaconda3 -f
+cd Contents/
+mv * ../..
+mv .gitconfig ../..
+mv .gitconfig~ ../..
+cd ../..
+echo "export PATH=~/anaconda3/bin:$PATH" >> .bashrc
+source .bashrc
+conda update --all
+conda install pip
+pip install setuputils typed-ast && pip install --user setuputils typed-ast
+pip install ipykernel && pip instal --user ipykernel
+python3 -m ipykernel install && python3 -m ipykernel install --user
+pip install tensorflow tensorflow-cpu tensorflow-gpu keras lib django pillow && pip install --user tensorflow tensorflow-cpu tensorflow-gpu keras lib django pillow
 ```
